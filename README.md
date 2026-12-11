@@ -1,8 +1,8 @@
- 👩🏻‍💻 Rodrigo Gabriel
+ 👩🏻‍💻 Olá, me chamo Rodrigo Farias
 
 **`Estudante de Engenharia de Softwares`**
 
-Me chamo Rodrigo Gabriel da S Farias, tenho 22 anos e sou natural do Rio Grande do Norte. Concluí o ensino médio no CDSL, atualmente, estou cursando **Engenharia de Softwares na Universidade Católica do RN**. Tenho interesse nas áreas de **Cybersecurity e Desenvolvedor de jogos**, recentemente comecei a estudar a linguagem de programação *RUST* e *ASSEMBLY* para o desenvolvimento do meu portefólio de linguagens de programação  . Sou completamente apaixonado por tecnologia, e irei criar um canal no Youtube para compartilhar meus conhecimentos. 
+Me chamo Rodrigo Gabriel, tenho 22 anos e sou natural do Rio Grande do Norte. Concluí o ensino médio no CDSL, atualmente, estou cursando **Engenharia de Softwares na Universidade Católica do RN**. Tenho interesse nas áreas de **Cybersecurity e Desenvolvedor de jogos**, recentemente comecei a estudar a linguagem de programação *RUST* e *ASSEMBLY* para o desenvolvimento do meu portefólio de linguagens de programação  . Sou completamente apaixonado por tecnologia, irei criar um canal no Youtube para compartilhar meus conhecimentos. 
  
 ### 🤖 Linguagens e Tecnologias
 
